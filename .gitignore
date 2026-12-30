@@ -1,0 +1,5 @@
+NOTAS_PRIVADAS.md
+pruebas/
+*.blend
+*.blend1
+__pycache__/
