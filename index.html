@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RESOL · Lentes de sol</title>
+<meta name="description" content="Mira el Salar a través del cristal, arma tus lentes de sol en 3D y pídelos por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A4BE8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230A4BE8'/><path d='M3 11h11l-1 9H6zM18 11h11l-3 9h-7zM13 11h6v2h-6z' fill='%23FFD600'/></svg>">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+<script type="importmap">{"imports":{"three":"./js/vendor/three.module.js"}}</script>
+</head>
+<body data-paso="inicio">
+<header class="tope"><a href="#inicio" class="marca">Resol</a><button type="button" id="pedidoTop">Armar los míos</button></header>
+<main>
+<section class="pista" id="inicio">
+  <div class="fijo">
+    <canvas id="lienzo" aria-label="Lentes de sol en 3D sobre el Salar. En el taller, arrástralos para girarlos."></canvas>
+    <div class="saludo">
+      <h1>Lentes para tanta luz.</h1>
+      <button type="button" id="mirar" class="macizo">Mirar por el cristal</button>
+    </div>
+    <div class="vista">
+      <p id="rotulo" aria-live="polite"></p>
+      <button type="button" id="sin" class="macizo" aria-pressed="false">Quitarme los lentes</button>
+      <button type="button" id="seguir" class="linea">Armar los míos</button>
+    </div>
+    <form class="taller" id="taller">
+      <fieldset class="modelos"><legend class="oculto">Modelo</legend><div id="modelos"></div><p><span id="forma"></span></p></fieldset>
+      <div class="panel">
+        <fieldset class="lunas"><legend>Cristal <b id="nCristal"></b></legend><div id="cristales"></div></fieldset>
+        <fieldset class="aros"><legend>Armazón <b id="nArmazon"></b></legend><div id="armazones"></div></fieldset>
+        <div class="pie"><b id="precio"></b><button type="submit" class="macizo pedir">Pedir por WhatsApp</button></div>
+      </div>
+      <div class="manos"><button type="button" id="girar" class="linea">Girar</button><button type="button" id="desarmar" class="linea" aria-pressed="false">Desarmar</button></div>
+    </form>
+    <p class="carga" role="status">Cargando los lentes…</p>
+  </div>
+</section>
+</main>
+<noscript>Para ver los lentes en 3D, activa JavaScript.</noscript>
+<script src="js/vendor/gsap.min.js"></script><script src="js/vendor/ScrollTrigger.min.js"></script><script src="js/vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
